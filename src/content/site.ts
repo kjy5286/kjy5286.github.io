@@ -336,6 +336,10 @@ export const skills: SkillGroup[] = [
     category: 'Deploy',
     items: ['Vercel', 'Git', 'Android Test Build'],
   },
+  {
+    category: 'AI Tools',
+    items: ['Claude', 'ChatGPT', '회의록 자동화', 'PR·테스트 자동화'],
+  },
 ]
 
 /**

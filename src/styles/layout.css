@@ -1310,6 +1310,11 @@
   html.snap #principles .principle__evidence {
     margin-top: 8px;
   }
+
+  /* 기술 스택 6줄이 한 화면에 들어오도록 */
+  html.snap .skills__row {
+    padding-block: 18px;
+  }
 }
 
 /* 높이가 낮은 화면(노트북 등): 글씨 크기는 그대로 두고 간격만 줄여 한 화면에 맞춤 */
