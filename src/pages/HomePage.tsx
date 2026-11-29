@@ -119,7 +119,7 @@ export function HomePage() {
       {/* 3. 기술 스택 */}
       <section id="skills" className="section panel" aria-labelledby="skills-title">
         <div className="container">
-          <SectionHead index="02" id="skills-title" title="기술 스택" lead="실제 프로젝트에서 사용한 기술입니다." />
+          <SectionHead index="02" id="skills-title" title="기술 스택" lead="실제 프로젝트에서 사용한 기술과 AI 활용 방식입니다." />
           <dl className="skills">
             {skills.map((g, i) => (
               <Reveal key={g.category} className="skills__row" delay={i}>
