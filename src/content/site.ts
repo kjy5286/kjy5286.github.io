@@ -337,8 +337,8 @@ export const skills: SkillGroup[] = [
     items: ['Vercel', 'Git', 'Android Test Build'],
   },
   {
-    category: 'AI Tools',
-    items: ['Claude', 'ChatGPT', '회의록 자동화', 'PR·테스트 자동화'],
+    category: 'AI 활용',
+    items: ['기획 교차 검토', '테스트 케이스 검증', '업무 자동화'],
   },
 ]
 
